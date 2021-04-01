@@ -1,0 +1,50 @@
+I'll try to keep a list of apps such as taskw-dart's `task add` app,
+for reference.
+
+One use for this list, is when trying to plan out features or
+behaviors, to consider the current and existing art on the matter.
+
+Ideally these are listed here:
+<https://taskwarrior.org/tools/>. Consider the list below as something
+of a personal list of projects I may look to for ideas.
+
+If anyone has tried some of the other Taskwarrior interfaces, such as
+mobile, web, TUI, or even just nice completion in CLI, that might help
+with ideas about designing mobile apps, please point them out.
+
+- From scratch
+  - Foreground
+    - last commit: today
+    - source: https://github.com/bgregos/foreground
+    - Play Store: https://play.google.com/store/apps/details?id=me.bgregos.brighttask
+    - apk downloads: https://github.com/bgregos/foreground/releases
+    - Language, frameworks, etc: Kotlin, Flow
+  - task add
+    - last commit: this month
+    - source: https://github.com/bradyt/taskw-dart
+    - Play Store: https://play.google.com/store/apps/details?id=info.tangential.task
+    - F-Droid: https://f-droid.org/en/packages/info.tangential.task/
+    - App Store: https://apps.apple.com/app/task-add/id1553253179
+    - Language, frameworks, etc: Dart, Flutter, InheritedWidget
+- Uses the Taskwarrior compiled binary
+  - Inthe.AM
+    - last commit: this month
+    - source: https://github.com/coddingtonbear/inthe.am
+    - webapp: https://inthe.am/
+    - Languages, frameworks, etc: Django, React
+  - TaskwarriorC2
+    - last commit: 2018-03-10
+    - first commit: 2016-04-28
+    - source: https://bitbucket.org/kvorobyev/taskwarriorc2/src/master/
+    - apk downloads: https://bitbucket.org/kvorobyev/taskwarriorc2/downloads/
+    - Languages, frameworks, etc: Electron
+  - Taskwarrior for Android
+    - last commit: 2016-04-12
+    - first commit: 2015-10-22
+    - source: https://bitbucket.org/kvorobyev/taskwarriorandroid
+    - Play Store: https://play.google.com/store/apps/details?id=kvj.taskw
+    - Languages, frameworks, etc: Java
+  - WingTask
+    - website: https://wingtask.com/
+    - demo: https://demo.wingtask.com/#/
+    - Languages, frameworks, etc: Chef, Rails, Elm, ZURB Foundation 6
