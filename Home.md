@@ -2,18 +2,6 @@ Welcome to the taskw-dart wiki!
 
 Known issues:
 
-# Certificates
-
-Project currently uses the following:
-
-```dart
-onBadCertificate: (Platform.isIOS) ? (_) => true : null,
-```
-
-My best lead so far, is to review the most similar unit test at the
-flutter project, and try to adapt to narrow down the issue. I haven't
-made time for that yet.
-
 # Trailing slashes
 
 If I add a task via the UI with the text `"hello\"`, and sync,
