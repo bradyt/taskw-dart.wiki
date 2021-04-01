@@ -88,6 +88,22 @@ still broken, and recurse. Potentially this leads to a single task
 that breaks. And because of those nice mathematical properties, it
 takes very few iterations to get there.
 
+However. This doesn't have a direct translation in this app.
+
+One application would be if you were having an issue with data coming
+from a self-hosted server, you could bisect the server's tx.data file.
+
+The `export` feature was recently added to the project. Once an
+`import` feature is added, potentially that could help with bisecting
+a list of tasks that the app is having an issue with.
+
+One almost imagines the app should know how to bisect for the
+user. But I think the real issue there is, as soon as the app
+encounters a task that is going to cause an error, it should present
+the error in a useful way to the user. Unfortunately, this is not yet
+done, but is prioritized, though I don't have an estimate on how much
+effort it will be.
+
 ## Debugging
 
 Although I am not accepting PRs at this time, you may want to interact
