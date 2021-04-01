@@ -2,6 +2,11 @@ Welcome to the taskw-dart wiki!
 
 Known issues:
 
+(Feel free to file these or related issues, if you want the ability to
+subscribe to issue statuses, etc. I've just put some here to keep some
+notes public while hoping to not clutter the issue tracker with
+smaller issues I find.)
+
 # Trailing slashes
 
 If I add a task via the UI with the text `"hello\"`, and sync,
