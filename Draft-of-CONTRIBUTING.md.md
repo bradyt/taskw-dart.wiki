@@ -66,7 +66,7 @@ being general in a way that solves many problems at once.
 So I do want to hear feature requests, it could be exactly what we
 need, or it may motivate another solution that solves many problems.
 
-It's possibly I've had the same problem as you, and did not think of
+It's possible I've had the same problem as you, and did not think of
 that feature request, or the discussion could help in getting the
 problem solved sooner.
 
