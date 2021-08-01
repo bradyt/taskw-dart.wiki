@@ -43,4 +43,14 @@ The following is from
     }
 ```
 
+Here's what a successful call to `statistics`
+([[black-24dp/1x/outline_show_chart_black_24dp.png|show_chart]]) may
+result in.
+
 [[Statistics-response.png]]
+
+Specifying the wrong port could result in a long wait and then the following.
+
+```
+SocketException: OS Error: Operation timed out, errno = 60, address = example.info, port = 58698
+```
