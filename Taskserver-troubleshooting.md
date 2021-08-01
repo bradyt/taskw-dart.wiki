@@ -42,3 +42,5 @@ The following is from
       status = 2;
     }
 ```
+
+[[Statistics-response.png]]
