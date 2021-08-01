@@ -54,3 +54,7 @@ Specifying the wrong port could result in a long wait and then the following.
 ```
 SocketException: OS Error: Operation timed out, errno = 60, address = example.info, port = 58698
 ```
+
+Incorrect credentials could result in the following error message:
+
+[[Incorrect-credentials.png]]
