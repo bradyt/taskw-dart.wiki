@@ -64,3 +64,7 @@ SocketException: Failed host lookup: 'example.info' (OS Error: nodename nor serv
 Incorrect credentials could result in the following error message:
 
 [[Incorrect-credentials.png]]
+
+If the OS APIs can't verify the server certificate with your CA file, you might see the following:
+
+[[Bad-certificate.png]]
