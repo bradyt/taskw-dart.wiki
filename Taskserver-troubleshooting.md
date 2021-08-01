@@ -55,6 +55,12 @@ Specifying the wrong port could result in a long wait and then the following.
 SocketException: OS Error: Operation timed out, errno = 60, address = example.info, port = 58698
 ```
 
+No internet connection could result in the following.
+
+```
+SocketException: Failed host lookup: 'example.info' (OS Error: nodename nor servname provided, or not known, errno = 8)
+```
+
 Incorrect credentials could result in the following error message:
 
 [[Incorrect-credentials.png]]
