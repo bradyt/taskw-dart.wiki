@@ -68,3 +68,7 @@ Incorrect credentials could result in the following error message:
 If the OS APIs can't verify the server certificate with your CA file, you might see the following:
 
 [[Bad-certificate.png]]
+
+Issues with your client certificate or key might result in something like the following:
+
+[[Private-key.png]]
