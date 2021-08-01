@@ -13,11 +13,11 @@ cd $pki
 ```conf
 # $TASKDDATA/config
 
-ca.cert       = /path/to/pki/generated/files/ca.cert.pem
-client.cert   = /path/to/pki/generated/files/client.cert.pem
-client.key    = /path/to/pki/generated/files/client.key.pem
-server.cert   = /etc/letsencrypt/live/$domain/fullchain.pem
-server.key    = /etc/letsencrypt/live/$domain/privkey.pem
+ca.cert     = /path/to/pki/generated/files/ca.cert.pem
+client.cert = /path/to/pki/generated/files/client.cert.pem
+client.key  = /path/to/pki/generated/files/client.key.pem
+server.cert = /etc/letsencrypt/live/$domain/fullchain.pem
+server.key  = /etc/letsencrypt/live/$domain/privkey.pem
 ```
 
 Check `taskd diagnostics` and make sure `privkey.pem` is readable. If
@@ -27,10 +27,10 @@ not, review
 ```conf
 # $HOME/.taskrc
 
-taskd.certificate =$home/.task/testing_account.cert.pem
-taskd.key         =$home/.task/testing_account.key.pem
-taskd.ca          =$home/.task/DST_ROOT_CA_X3.crt
-taskd.server      =$domain:53589
+taskd.certificate = $home/.task/testing_account.cert.pem
+taskd.key         = $home/.task/testing_account.key.pem
+taskd.ca          = $home/.task/DST_ROOT_CA_X3.crt
+taskd.server      = $domain:53589
 ```
 
 Contents of `DST_ROOT_CA_X3.crt` are from
