@@ -22,7 +22,7 @@ server.key    = /etc/letsencrypt/live/$domain/privkey.pem
 
 Check `taskd diagnostics` and make sure `privkey.pem` is readable. If
 not, review
-<https://certbot.eff.org/docs/using.html?highlight=renew#where-are-my-certificates>
+<https://certbot.eff.org/docs/using.html?highlight=renew#where-are-my-certificates>.
 
 ```conf
 # $HOME/.taskrc
