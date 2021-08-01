@@ -43,6 +43,7 @@ with ideas about designing mobile apps, please point them out.
     - first commit: 2015-10-22
     - source: https://bitbucket.org/kvorobyev/taskwarriorandroid
     - Play Store: https://play.google.com/store/apps/details?id=kvj.taskw
+    - F-Droid: https://f-droid.org/en/packages/kvj.taskw/
     - Languages, frameworks, etc: Java
   - WingTask
     - website: https://wingtask.com/
