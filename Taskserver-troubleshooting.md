@@ -49,6 +49,8 @@ result in.
 
 [[Statistics-response.png]]
 
+# SocketException
+
 Specifying the wrong port could result in a long wait and then the following.
 
 ```
@@ -61,17 +63,25 @@ No internet connection could result in the following.
 SocketException: Failed host lookup: 'example.info' (OS Error: nodename nor servname provided, or not known, errno = 8)
 ```
 
+# TaskserverResponseException
+
 Incorrect credentials could result in the following error message:
 
 [[Incorrect-credentials.png]]
+
+# BadCertificateException
 
 If the OS APIs can't verify the server certificate with your CA file, you might see the following:
 
 [[Bad-certificate.png]]
 
+# TlsException
+
 Issues with your client certificate or key might result in something like the following:
 
 [[Private-key.png]]
+
+# EmptyResponseException
 
 If the CA configured on your Taskserver do not match the client cert/key pair configured on your client, the server may send a response of an empty list of bytes, which may result in the following:
 
