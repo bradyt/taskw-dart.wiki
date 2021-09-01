@@ -72,3 +72,7 @@ If the OS APIs can't verify the server certificate with your CA file, you might 
 Issues with your client certificate or key might result in something like the following:
 
 [[Private-key.png]]
+
+If the CA configured on your Taskserver do not match the client cert/key pair configured on your client, the server may send a response of an empty list of bytes, which may result in the following:
+
+[[Empty-response.png]]
