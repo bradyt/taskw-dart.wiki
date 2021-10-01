@@ -29,9 +29,9 @@ not, review
 
 taskd.certificate = $home/.task/testing_account.cert.pem
 taskd.key         = $home/.task/testing_account.key.pem
-taskd.ca          = $home/.task/IdenTrustCommercialRootCA.txt
+taskd.ca          = $home/.task/isrgrootx1.pem
 taskd.server      = $domain:53589
 ```
 
-Contents of `IdenTrustCommercialRootCA.txt` are from
-<https://www.identrust.com/identrust-commercial-root-ca-1>.
+Contents of `isrgrootx1.pem` are from
+<https://letsencrypt.org/certificates/>.
