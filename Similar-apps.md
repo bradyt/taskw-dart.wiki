@@ -17,6 +17,7 @@ with ideas about designing mobile apps, please point them out.
     - last commit: today
     - source: https://github.com/bgregos/foreground
     - Play Store: https://play.google.com/store/apps/details?id=me.bgregos.brighttask
+    - F-Droid: https://f-droid.org/en/packages/me.bgregos.brighttask/
     - apk downloads: https://github.com/bgregos/foreground/releases
     - Language, frameworks, etc: Kotlin, Flow
   - task add
