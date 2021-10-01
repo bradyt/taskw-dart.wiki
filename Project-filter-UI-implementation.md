@@ -2,7 +2,7 @@ Drafting ideas on intended improvement to project filter UI.
 
 ## visual changes
 
-Currently for projects a, b.c, b.c.d, we might see simply the
+Currently for projects `a`, `b.c`, `b.c.d`, we might see simply the
 following:
 
 ```
@@ -11,8 +11,8 @@ b.c      7
 b.c.d    5
 ```
 
-The implication here is that there are 3 tasks with project:a, 2 tasks
-with project:b.c, and 5 tasks with project:b.c.d.
+The implication here is that there are 3 tasks with `project:a`, 2 tasks
+with `project:b.c`, and 5 tasks with `project:b.c.d`.
 
 But I'm imagining a better and more expected interface would be the
 following.
@@ -23,7 +23,7 @@ a        3
 b        7
 ```
 
-Where b is an expandable section to see the following:
+Where `b` is an expandable section to see the following:
 
 ```
 a        3
@@ -31,7 +31,7 @@ b        7
  b.c     7
 ```
 
-And in turn, to unfold the b.c as a button:
+And in turn, to unfold the `b.c` as a button:
 
 ```
 a        3
@@ -70,7 +70,6 @@ class ProjectNode {
 }
 ```
 
-If that assumption is right, it might be a wise idea to implement this
-in one of two ways. 1. brute force the algorithm, copying subtrees for
-updates, or 2. research tree algorithms for an easy way to construct
-this tree with a reasonable time complexity.
+If that assumption is right, I would then want to consider if any tree
+algorithms would have any significant improvements in terms of time or
+space complexity.
