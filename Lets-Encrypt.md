@@ -10,7 +10,7 @@ cd $pki
 ./generate testing_account
 ```
 
-```conf
+```inputrc
 # $TASKDDATA/config
 
 ca.cert     = /path/to/pki/generated/files/ca.cert.pem
@@ -24,7 +24,7 @@ Check `taskd diagnostics` and make sure `privkey.pem` is readable. If
 not, review
 <https://certbot.eff.org/docs/using.html?highlight=renew#where-are-my-certificates>.
 
-```conf
+```inputrc
 # $HOME/.taskrc
 
 taskd.certificate = $home/.task/testing_account.cert.pem
