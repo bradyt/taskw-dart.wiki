@@ -29,7 +29,7 @@ not, review
 
 taskd.certificate = $home/.task/testing_account.cert.pem
 taskd.key         = $home/.task/testing_account.key.pem
-taskd.ca          = $home/.task/isrgrootx1.pem
+# taskd.ca          = $home/.task/isrgrootx1.pem
 taskd.server      = $domain:53589
 ```
 
