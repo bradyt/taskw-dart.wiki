@@ -73,3 +73,16 @@ class ProjectNode {
 If that assumption is right, I would then want to consider if any tree
 algorithms would have any significant improvements in terms of time or
 space complexity.
+
+## tricky points; filters from hidden tasks
+
+The entire app needs to have a good sense of what filter buttons are
+available, given that some filters may not apply to pending data, for
+
+
+So we need a deliberate system to decide what tasks generate the
+available filters.
+
+Also, if a filter results in an empty list, that filter in a sense
+isn't available, but we might need it to be still visible as a filter,
+so that it can be deselected, if not at least automatically.
