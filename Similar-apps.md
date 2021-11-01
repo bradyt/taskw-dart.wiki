@@ -50,7 +50,6 @@ with ideas about designing mobile apps, please point them out.
     - website: https://wingtask.com/
     - demo: https://demo.wingtask.com/#/
     - Languages, frameworks, etc: Chef, Rails, Elm, ZURB Foundation 6
-    - Doesn't seem to use `taskd.cert` and `taskd.key`, may have set `taskd config trust='allow all'`.
 - TUI apps
   - taskwarrior-tui
     - last commit: today
