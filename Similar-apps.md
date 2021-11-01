@@ -12,7 +12,7 @@ If anyone has tried some of the other Taskwarrior interfaces, such as
 mobile, web, TUI, or even just nice completion in CLI, that might help
 with ideas about designing mobile apps, please point them out.
 
-- From scratch
+- From scratch / taskd client
   - Foreground
     - last commit: last quarter
     - source: https://github.com/bgregos/foreground
