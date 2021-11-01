@@ -92,3 +92,23 @@ If the CA configured on your Taskserver do not match the client cert/key pair co
 Incorrect credentials could result in the following error message:
 
 [[Incorrect-credentials.png]]
+
+
+# Troubleshooting PEM files
+
+From <https://github.com/GothenburgBitFactory/taskserver/tree/v1.1.0/pki>:
+
+> Note, you can inspect any cert with the command:
+>
+>     $ gnutls-certtool -i --infile $CERT
+
+> Validate a certificate with:
+>
+>     $ gnutls-certtool --verify --infile client.cert.pem --load-ca-certificate ca.cert.pem
+
+Examples:
+
+```sh
+> certtool --verify --infile <server.cert> --load-ca-certificate <ca.cert>
+> certtool --verify --infile /etc/letsencrypt/live/<domain>/fullchain.pem
+```
