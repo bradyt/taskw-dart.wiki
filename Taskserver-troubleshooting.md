@@ -1,3 +1,5 @@
+# Notes on Taskserver responses
+
 If you see errors during statistics or synchronization requests, you
 may consider the following notes.
 
@@ -43,15 +45,17 @@ The following is from
     }
 ```
 
+## Statistics success
+
 Here's what a successful call to `statistics`
 ([[black-24dp/1x/outline_show_chart_black_24dp.png|show_chart]]) may
 result in.
 
 [[Statistics-response.png]]
 
-# Exceptions
+## Exceptions ##
 
-## SocketException
+### SocketException ###
 
 Specifying the wrong port could result in a long wait and then the following.
 
@@ -65,25 +69,25 @@ No internet connection could result in the following.
 SocketException: Failed host lookup: 'example.info' (OS Error: nodename nor servname provided, or not known, errno = 8)
 ```
 
-## BadCertificateException
+### BadCertificateException ###
 
 If the OS APIs can't verify the server certificate with your CA file, you might see the following:
 
 [[Bad-certificate.png]]
 
-## TlsException
+### TlsException ###
 
 Issues with your client certificate or key might result in something like the following:
 
 [[Private-key.png]]
 
-## EmptyResponseException
+### EmptyResponseException ###
 
 If the CA configured on your Taskserver do not match the client cert/key pair configured on your client, the server may send a response of an empty list of bytes, which may result in the following:
 
 [[Empty-response.png]]
 
-## TaskserverResponseException
+### TaskserverResponseException ###
 
 Incorrect credentials could result in the following error message:
 
