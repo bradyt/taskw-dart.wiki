@@ -14,8 +14,6 @@ cd $pki
 # $TASKDDATA/config
 
 ca.cert     = /path/to/pki/generated/files/ca.cert.pem
-client.cert = /path/to/pki/generated/files/client.cert.pem
-client.key  = /path/to/pki/generated/files/client.key.pem
 server.cert = /etc/letsencrypt/live/$domain/fullchain.pem
 server.key  = /etc/letsencrypt/live/$domain/privkey.pem
 ```
