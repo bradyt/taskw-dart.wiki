@@ -112,3 +112,41 @@ Examples:
 > certtool --verify --infile <server.cert> --load-ca-certificate <ca.cert>
 > certtool --verify --infile /etc/letsencrypt/live/<domain>/fullchain.pem
 ```
+
+# Let's Encrypt
+
+Notes adapted from <https://taskwarrior.org/support/faq.html#q12>.
+
+``` sh
+sudo certbot certonly # interactive prompts, or use:
+# sudo certbot certonly --standalone -m $email --agree-tos --no-eff-email -d $domain
+sudo chmod 0755 /etc/letsencrypt/{live,archive} # https://certbot.eff.org/docs/using.html?highlight=renew#where-are-my-certificates
+# review link to provide access to privkey1.pem
+cd $pki
+./generate
+./generate testing_account
+```
+
+```inputrc
+# $TASKDDATA/config
+
+ca.cert     = /path/to/pki/generated/files/ca.cert.pem
+server.cert = /etc/letsencrypt/live/$domain/fullchain.pem
+server.key  = /etc/letsencrypt/live/$domain/privkey.pem
+```
+
+Check `taskd diagnostics` and make sure `privkey.pem` is readable. If
+not, review
+<https://certbot.eff.org/docs/using.html?highlight=renew#where-are-my-certificates>.
+
+```inputrc
+# $HOME/.taskrc
+
+taskd.certificate = $home/.task/testing_account.cert.pem
+taskd.key         = $home/.task/testing_account.key.pem
+# taskd.ca          = $home/.task/isrgrootx1.pem
+taskd.server      = $domain:53589
+```
+
+Contents of `isrgrootx1.pem` are from
+<https://letsencrypt.org/certificates/>.
