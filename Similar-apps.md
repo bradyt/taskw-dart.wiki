@@ -14,7 +14,7 @@ with ideas about designing mobile apps, please point them out.
 
 - From scratch
   - Foreground
-    - last commit: today
+    - last commit: last quarter
     - source: https://github.com/bgregos/foreground
     - Play Store: https://play.google.com/store/apps/details?id=me.bgregos.brighttask
     - F-Droid: https://f-droid.org/en/packages/me.bgregos.brighttask/
@@ -29,7 +29,7 @@ with ideas about designing mobile apps, please point them out.
     - Language, frameworks, etc: Dart, Flutter, InheritedWidget
 - Uses the Taskwarrior compiled binary
   - Inthe.AM
-    - last commit: this month
+    - last commit: last quarter
     - source: https://github.com/coddingtonbear/inthe.am
     - webapp: https://inthe.am/
     - Languages, frameworks, etc: Django, React
@@ -50,3 +50,9 @@ with ideas about designing mobile apps, please point them out.
     - website: https://wingtask.com/
     - demo: https://demo.wingtask.com/#/
     - Languages, frameworks, etc: Chef, Rails, Elm, ZURB Foundation 6
+- TUI apps
+  - taskwarrior-tui
+    - last commit: today
+    - source: https://github.com/kdheepak/taskwarrior-tui
+    - brew, pacman, yay, snap, zinit: https://kdheepak.com/taskwarrior-tui/installation/
+    - Languages, frameworks, etc: Rust, tui-rs, crossterm
