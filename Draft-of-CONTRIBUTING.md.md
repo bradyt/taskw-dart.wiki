@@ -13,13 +13,20 @@ There is currently no intention to review, accept, or merge pull
 requests. There are several factors obstructing this, and considering
 those factors is not scheduled.
 
-# Bug Reports
+# Issues
+
+Please try to limit issue threads to one topic.
+
+When appropriate, please indicate actual behavior and expected
+behavior.
+
+## Bug Reports
 
 Yes please, I want to know about bugs. All I have in return is karma
 and gratitude, please disregard the grumpiness if you catch me in a
 grumpy mood.
 
-# Feature Requests
+## Feature Requests
 
 Okay, it's good to get feature requests, but keep all of the following
 in mind.
