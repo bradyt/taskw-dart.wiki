@@ -31,6 +31,7 @@ with ideas about designing mobile apps, please point them out.
     - last release: 2015-07-28
     - website: https://mirakel.azapps.de/
     - source: https://github.com/MirakelX/mirakel-android
+    - notes: Interesting UI, especially for new task, but I didn't get sync to work
 - Uses Taskwarrior software more directly
   - TaskwarriorC2
     - last commit: 2018-03-10
@@ -45,12 +46,16 @@ with ideas about designing mobile apps, please point them out.
     - Play Store: https://play.google.com/store/apps/details?id=kvj.taskw
     - F-Droid: https://f-droid.org/en/packages/kvj.taskw/
     - Languages, frameworks, etc: Java
+- Webapps
+  - Inthe.AM
+    - last commit: last quarter
+    - source: https://github.com/coddingtonbear/inthe.am
+    - webapp: https://inthe.am/
+    - Languages, frameworks, etc: Django, React
   - WingTask
     - website: https://wingtask.com/
     - demo: https://demo.wingtask.com/#/
     - Languages, frameworks, etc: Chef, Rails, Elm, ZURB Foundation 6
-    - Server response does not suggest taskd 1.1.0 stable
-    - No public issue tracker
 - TUI apps
   - taskwarrior-tui
     - last commit: today
