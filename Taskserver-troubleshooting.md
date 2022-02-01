@@ -48,10 +48,10 @@ The following is from
 ## Statistics success
 
 Here's what a successful call to `statistics`
-([[black-24dp/1x/outline_show_chart_black_24dp.png|show_chart]]) may
-result in.
+([[imgs/black-24dp/1x/outline_show_chart_black_24dp.png|show_chart]])
+may result in.
 
-[[Statistics-response.png]]
+[[imgs/Statistics-response.png]]
 
 ## Exceptions ##
 
@@ -73,25 +73,25 @@ SocketException: Failed host lookup: 'example.info' (OS Error: nodename nor serv
 
 If the OS APIs can't verify the server certificate with your CA file, you might see the following:
 
-[[Bad-certificate.png]]
+[[imgs/Bad-certificate.png]]
 
 ### TlsException ###
 
 Issues with your client certificate or key might result in something like the following:
 
-[[Private-key.png]]
+[[imgs/Private-key.png]]
 
 ### EmptyResponseException ###
 
 If the CA configured on your Taskserver do not match the client cert/key pair configured on your client, the server may send a response of an empty list of bytes, which may result in the following:
 
-[[Empty-response.png]]
+[[imgs/Empty-response.png]]
 
 ### TaskserverResponseException ###
 
 Incorrect credentials could result in the following error message:
 
-[[Incorrect-credentials.png]]
+[[imgs/Incorrect-credentials.png]]
 
 
 # Troubleshooting PEM files
