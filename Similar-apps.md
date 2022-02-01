@@ -27,7 +27,7 @@ with ideas about designing mobile apps, please point them out.
     - F-Droid: https://f-droid.org/en/packages/info.tangential.task/
     - App Store: https://apps.apple.com/app/task-add/id1553253179
     - Language, frameworks, etc: Dart, Flutter, InheritedWidget
-- Uses the Taskwarrior compiled binary
+- Uses Taskwarrior software more directly
   - Inthe.AM
     - last commit: last quarter
     - source: https://github.com/coddingtonbear/inthe.am
