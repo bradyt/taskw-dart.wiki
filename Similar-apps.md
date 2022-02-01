@@ -31,7 +31,14 @@ with ideas about designing mobile apps, please point them out.
     - last release: 2015-07-28
     - website: https://mirakel.azapps.de/
     - source: https://github.com/MirakelX/mirakel-android
-    - notes: Interesting UI, especially for new task, but I didn't get sync to work
+    - F-Droid: https://f-droid.org/en/packages/de.azapps.mirakelandroid/
+    - apk downloads: https://mirakel.azapps.de/releases.html
+    - notes:
+      - Interesting UI, especially for new task
+      - I didn't get sync to work
+      - Looking for maintainer
+      - There's a recent merged request apparently to get it working on Android 11, but I haven't tried building it
+      - Started out as a "Wunderlist clone"... wunder and mirakel are German words, apparently of similar meaning
 - Uses Taskwarrior software more directly
   - TaskwarriorC2
     - last commit: 2018-03-10
