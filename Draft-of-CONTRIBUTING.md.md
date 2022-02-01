@@ -141,12 +141,11 @@ You can also debug a Taskserver on localhost. Please see the
 directory. Note that localhost may not be visible to connected
 devices.
 
+EDIT: New notes at
+<https://github.com/bradyt/taskw-dart/wiki/Running-Taskserver-locally>.
+
 The localhost fixture is used in some of the Github Action CI unit
 tests.
-
-Note that it will be more awkward to get the localhost set up on
-Windows, but I made sure I got it to work at least once, essentially
-using WSL.
 
 I've been looking at refactoring those localhost scripts so that they
 can be imported as a Dart library, possibly making tests for some

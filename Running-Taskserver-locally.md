@@ -62,6 +62,9 @@ I did have issues when the Debian terminal used the `dart` from the
 installing to Linux, and ensure that `readlink -f $(which dart)`
 resolves to an address that does not start with `/mnt/c/`.
 
+You'll need `dart`, `make`, `taskd` and `taskwarrior`/`task` on the
+Linux system.
+
 # Android client
 
 If you are connecting to the locally running taskd process from
@@ -73,3 +76,9 @@ If you are wondering what changes, essentially, whereas usually it
 works fine for taskd to bind to `localhost`, and the app to connect
 using the same address `localhost`, with Android, taskd has to bind to
 `127.0.0.1` and the app needs to connect with address `10.0.2.2`.
+
+# Docker
+
+You can in some cases replace the first terminal's commands with `cd
+docker` and `make`. Originally I may have created this to work for
+Windows users, but the usage has drifted and broken on Windows.
