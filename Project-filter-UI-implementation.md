@@ -79,6 +79,15 @@ user will have to reach for radio icon to toggle non-leaf filter.
 But it works, and allows us to focus on just getting the algorithm,
 scrolling, etc, working.
 
+Try the following to reverse colors:
+
+```dart
+ExpansionTile(
+  textColor: Theme.of(context).textTheme.subtitle1!.color,
+  collapsedTextColor: Theme.of(context).colorScheme.primary,
+)
+```
+
 ## algorithm
 
 Presumably a custom tree object is the most natural representation, to
