@@ -2,6 +2,7 @@ Example of how to debug on macOS.
 
 ```
 cd fixture
+make install
 make setup
 make
 ```
