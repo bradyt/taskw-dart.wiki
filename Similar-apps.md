@@ -27,6 +27,10 @@ with ideas about designing mobile apps, please point them out.
     - F-Droid: https://f-droid.org/en/packages/info.tangential.task/
     - App Store: https://apps.apple.com/app/task-add/id1553253179
     - Language, frameworks, etc: Dart, Flutter, InheritedWidget
+  - Mirakel
+    - last release: 2015-07-28
+    - website: https://mirakel.azapps.de/
+    - source: https://github.com/MirakelX/mirakel-android
 - Uses Taskwarrior software more directly
   - Inthe.AM
     - last commit: last quarter
