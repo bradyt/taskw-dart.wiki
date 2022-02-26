@@ -12,3 +12,8 @@ process.
 I imagine one could also serve taskd from a raspberry pi running at
 home, and sync the mobile app away from home. I would wager one USD
 that someone is already doing that.
+
+EDIT: Seems to work fine, follow example for Android emulator, setting
+binding and client address to the IP address of desktop computer on
+LAN. If you use `flutter run -d <device>`, the files are copied to
+`task/assets`.
