@@ -10,3 +10,12 @@ Maybe this sort of list could be moved to store listings or README.
 - consider long press of a task for a popup modify UI
 - rethink `until` attribute action, or gc
 - implement UDA parsing towards UI, to address `priority` changes
+
+Suggestions by users outside of issue tracker:
+
+(I might not prioritize these or file them myself, but I think it's
+useful to record them semi-publicly.)
+
+- user can lose tag modifications if they press back twice; consider
+  some cue when user presses back imply loss of changes
+- auto sync; "best" design is not obvious to me
