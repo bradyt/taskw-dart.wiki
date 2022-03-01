@@ -23,6 +23,20 @@ the code could use some refactoring.
   - In other words, UI/layout code seems to make direct calls to
     memory, which doesn't seem ideal for writing widget test
 
+### What motivates each change? Are you simply increasing code coverage?
+
+The primary driver for refactoring is to write widget tests. The
+primary driver for the widget tests is code coverage. This doesn't
+really guarantee any behavior in the app. If I understand correctly,
+code coverage just checks that a line of code was called during tests.
+It does not indicate that some particular behavior was checked. I hope
+to emphasize that later. I don't think emphasizing code coverage is a
+waste of time. I think in the process of increasing the code coverage,
+I will be structuring the code in a way that makes it easier to write
+tests for, and once I return to the code to check that various
+behaviors are guaranteed, that process should be easier than if I
+hadn't first gone through the project increasing code coverage.
+
 ### Where?
 
 There are four subdirectory packages, i.e., `task`, `taskc`, `taskj`
