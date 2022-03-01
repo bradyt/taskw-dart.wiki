@@ -19,7 +19,8 @@ subtasks are not clear. I may also keep notes here on what areas of
 the code could use some refactoring.
 
 - StorageWidget is somewhat of a mess
-- Profiles UI appears to be not very "functional", in the FP sense
+- Profile and Query UIs appear to be not very "functional", in the FP
+  sense
   - In other words, UI/layout code seems to make direct calls to
     memory, which doesn't seem ideal for writing widget test
 
