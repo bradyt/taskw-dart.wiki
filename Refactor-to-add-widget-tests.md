@@ -38,6 +38,14 @@ tests for, and once I return to the code to check that various
 behaviors are guaranteed, that process should be easier than if I
 hadn't first gone through the project increasing code coverage.
 
+I do think increasing code coverage will encourage cleaner code, for
+example separating logic from layout and display, as well as code that
+is easier to modify. And that all should make it easier to later write
+tests that check for widget behavior.
+
+But, code coverage alone can indicate that at least those widgets
+don't error simply by being called. There is that immediate effect.
+
 ### Where?
 
 There are four subdirectory packages, i.e., `task`, `taskc`, `taskj`
