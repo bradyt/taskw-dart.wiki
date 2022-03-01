@@ -10,6 +10,7 @@ Maybe this sort of list could be moved to store listings or README.
 - consider long press of a task for a popup modify UI
 - rethink `until` attribute action, or gc
 - implement UDA parsing towards UI, to address `priority` changes
+- ensure long project names can be read, for example with horizontal scrolling
 
 Suggestions by users outside of issue tracker:
 
