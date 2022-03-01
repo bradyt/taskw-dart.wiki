@@ -14,6 +14,12 @@ response.header = {
 #2      _StorageWidgetState.synchronize (package:task/src/widgets/storage_widget.dart:290:20) <asynchronous suspension>
 ```
 
+It looks like Taskserver could not find the sync key in the file
+`$TASKDDATA/orgs/$org/users/$key/tx.data`.
+
+The sync key is different from your PEM file key, or your
+taskd.credentials key (`$org/$user/$key`).
+
 This can happen if a profile has previously synchronized with server,
 and tx.data is deleted, or server account is changed.
 
@@ -56,3 +62,7 @@ approaches suggested on some issue threads at Taskwarrior and related
 projects, for example they may effectively resend the entire list to
 the Taskserver. But I am not sure that is fully supported by
 Taskserver, and may lead to bugs.
+
+If anyone has ideas on how to improve the experience here, with some
+assurety of integrity over all edge cases, please consider
+contributing to a new or existing issue thread.
