@@ -7,10 +7,11 @@ may contribute to maintaining motivation and priority.
 - automated screenshots for store listings
 - lower chance of bugs in a release
 - may encourage better understanding of framework
-- encourage refactor to separate logic from layout
-  - among other side effects, this may encourage designing layouts for
-    different screen sizes... currently only small screens are taken
-    into consideration
+- encourage refactor to separate logic from layout and display
+  - among other side effects, this may encourage:
+    - designing layouts for different screen sizes... currently only
+      small screens are taken into consideration
+    - a11y, i18n, l10n
 - adding new features may be easier
 
 I'm in the process, and it's a somewhat large task, and at times the
