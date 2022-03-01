@@ -1,0 +1,5 @@
+- remove `status:waiting` from implementation (review implications)
+- add batch editing
+- consider long press of a task for a popup modify UI
+- rethink `until` attribute action, or gc
+- implement UDA parsing towards UI, to address `priority` changes
