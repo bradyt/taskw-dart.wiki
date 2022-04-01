@@ -24,6 +24,11 @@ the code could use some refactoring.
   - In other words, UI/layout code seems to make direct calls to
     memory, which doesn't seem ideal for writing widget test
 
+Related tasks:
+
+- Add test coverage to taskc library
+- Bump Taskwarrior from 2.5.3 to 2.6.2, in Docker image for CI
+
 ### What motivates each change? Are you simply increasing code coverage?
 
 The primary driver for refactoring is to write widget tests. The
