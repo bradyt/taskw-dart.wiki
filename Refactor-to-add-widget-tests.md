@@ -28,6 +28,7 @@ Related tasks:
 
 - [x] Add test coverage to taskc library
 - [x] Bump Taskwarrior from 2.5.3 to 2.6.2, in Docker image for CI
+- [ ] Add test coverage for the flutter task app
 
 ### What motivates each change? Are you simply increasing code coverage?
 
