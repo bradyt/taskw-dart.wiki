@@ -1,0 +1,2 @@
+taskd.server=example.info:53589
+taskd.credentials=x/y/z
